@@ -38,13 +38,12 @@ static Move random_move(const Presentation& p, std::mt19937_64& rng) {
 }
 
 int main() {
-    // --- word-level sanity
     CHECK(reduce(Word{1, -1, 2}) == Word{2});
     CHECK(multiply(Word{1, 2}, Word{-2, -1}).empty());
     CHECK(conjugate(Word{1, 2}, 1) == Word{2, 1});          // x^-1 (x y) x = y x
     CHECK(inverse(Word{1, -2, 3}) == (Word{-3, 2, -1}));
 
-    // --- random walk from AK(3) with a length cap, then undo it exactly
+    // random walk from AK(3) with a length cap, then undo it exactly
     std::mt19937_64 rng(12345);
     const Presentation start = ak3();
     for (int trial = 0; trial < 200; ++trial) {
@@ -64,7 +63,7 @@ int main() {
         CHECK(p == start);
     }
 
-    // --- official ids (spec table ac-r2-v1)
+    // official ids 
     CHECK(official_id(INV(0)) == 0 && official_id(INV(1)) == 1);
     CHECK(official_id(MUL(0, 1)) == 2 && official_id(MULI(0, 1)) == 3);
     CHECK(official_id(MUL(1, 0)) == 4 && official_id(MULI(1, 0)) == 5);
@@ -79,12 +78,11 @@ int main() {
         CHECK(apply(q, CONJ(0, 1)) == nullptr && q.r[0] == (Word{2, 1}));
     }
 
-    // --- stabilization round trip
     {
         Presentation p = start;
         CHECK(apply(p, ADD()) == nullptr);
         CHECK(p.n == 3 && p.r.size() == 3 && p.r[2] == Word{3});
-        CHECK(apply(p, CONJ(0, 3)) == nullptr);   // allowed: g = x_3 is now a valid letter
+        CHECK(apply(p, CONJ(0, 3)) == nullptr);   // note g = x_3 is now a valid letter
         CHECK(apply(p, CONJ(0, -3)) == nullptr);
         CHECK(apply(p, REM()) == nullptr);
         CHECK(p == start);
@@ -101,7 +99,6 @@ int main() {
         CHECK(p == start);
     }
 
-    // --- targets
     {
         Presentation p;
         p.n = 2;
