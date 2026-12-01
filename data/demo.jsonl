@@ -1,0 +1,13 @@
+{"challenge_id": "ac-00001", "description": "<x, y | x^1 = y^2; x y x = y x y>"}
+{"challenge_id": "ac-00002", "description": "<x, y | x^2 = y^3; x y x = y x y>"}
+{"challenge_id": "ac-00003", "description": "<x, y | x^3 = y^4; x y x = y x y>"}
+{"challenge_id": "ac-00004", "description": "<x, y | x^4 = y^5; x y x = y x y>"}
+{"challenge_id": "ac-00005", "description": "<x, y | x^-1 y^1 x = y^2; x = y^-1 x y x^-1>"}
+{"challenge_id": "ac-00006", "description": "<x, y | x^-1 y^2 x = y^3; x = y^-1 x y x^-1>"}
+{"challenge_id": "ac-00007", "description": "<x, y | x^-1 y^3 x = y^4; x = y^-1 x y x^-1>"}
+{"challenge_id": "ac-00008", "description": "<x, y | x^-1 y^4 x = y^5; x = y^-1 x y x^-1>"}
+{"challenge_id": "ac-00009", "description": "<x, y | x^-1 y^5 x = y^6; x = y^-1 x y x^-1>"}
+{"challenge_id": "ac-00010", "description": "<x, y | x^-1 y^6 x = y^7; x = y^-1 x y x^-1>"}
+{"challenge_id": "ac-00011", "description": "<x, y | x^-1 y^7 x = y^8; x = y^-1 x y x^-1>"}
+{"challenge_id": "ac-00012", "description": "<x, y | x^-1 y^8 x = y^9; x = y^-1 x y x^-1>"}
+{"challenge_id": "ac-00013", "description": "<x, y | x y = 1; y = 1>"}

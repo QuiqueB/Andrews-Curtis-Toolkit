@@ -1,0 +1,2 @@
+target	depth_edges	primitive_moves	peak_total_len	peak_relator_len	phi	state	target_state	duplicates
+ac-00399	0	0	13	7	0	n=2 | abaBAB aaaBBBB	n=2 | BABaba BBBBaaa	2

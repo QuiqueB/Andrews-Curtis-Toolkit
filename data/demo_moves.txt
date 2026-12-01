@@ -1,0 +1,3 @@
+INV 2
+MUL 1 2
+INV 2
